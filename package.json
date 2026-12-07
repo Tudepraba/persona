@@ -1,0 +1,13 @@
+{
+  "name": "tude-praba-portfolio-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portofolio Tude Praba dengan endpoint GET API menggunakan Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
