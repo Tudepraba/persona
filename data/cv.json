@@ -1,0 +1,54 @@
+{
+  "nama": "I Putu Gwasty Praba Narsa",
+  "nama_panggilan": "Tude Praba",
+  "tempat_tanggal_lahir": "Denpasar, 28 Oktober 2005",
+  "alamat": "Jalan Teuku Umar Gang Garuda No. 7",
+  "telepon": "081337578426",
+  "email": "tudepraba28@gmail.com",
+  "status": "Mahasiswa Sistem Komputer ITB STIKOM Bali",
+  "tentang": [
+    "Saya lahir di Denpasar, 28-10-2005, dan tinggal di Denpasar.",
+    "Saya memiliki cita-cita menjadi front-end web developer dan memiliki hobi mencoba hal-hal baru."
+  ],
+  "pendidikan": [
+    {
+      "jenjang": "SD",
+      "institusi": "SD Cipta Dharma"
+    },
+    {
+      "jenjang": "SMP",
+      "institusi": "SMP Saraswati 1 Denpasar"
+    },
+    {
+      "jenjang": "SMK",
+      "institusi": "SMK TI Bali Global Denpasar"
+    },
+    {
+      "jenjang": "Kuliah",
+      "institusi": "ITB STIKOM Bali"
+    }
+  ],
+  "keahlian": [
+    {
+      "nama": "HTML & CSS",
+      "deskripsi": "Struktur web dan styling web modern."
+    },
+    {
+      "nama": "JavaScript",
+      "deskripsi": "Logika interaktif."
+    },
+    {
+      "nama": "Responsive Design",
+      "deskripsi": "Tampilan web yang optimal di berbagai perangkat."
+    },
+    {
+      "nama": "Git & GitHub",
+      "deskripsi": "Manajemen versi dan kolaborasi kode."
+    }
+  ],
+  "kontak": {
+    "linkedin": "https://www.linkedin.com/in/tude-praba-6b4656257",
+    "github": "https://github.com/tudepraba"
+  },
+  "foto": "assets/img/foto-profil.jpg"
+}
